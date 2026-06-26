@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-be: #F5F0E8;
+  --color-be-dark: #EDE7D9;
+  --color-be-card: #FDFBF7;
+  --color-cam: #E8751A;
+  --color-cam-hover: #D06410;
+  --color-cam-light: #FDF0E6;
+  --color-text: #4A3728;
+  --color-text-light: #8B7355;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-be);
+  color: var(--color-text);
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
